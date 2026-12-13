@@ -1,0 +1,18 @@
+{
+  "title": "Cordis 学习笔记 #6：EffectScope",
+  "tags": [
+    "笔记"
+  ],
+  "date": "2026-11-13T17:43",
+  "summary": "4.0-alpha 收成单一 EffectScope，Context 拆出 reflect。",
+  "cover": "/blogs/cordis06/7c81f6a2c13da253.png",
+  "hidden": false,
+  "category": "",
+  "attachments": [
+    {
+      "name": "Cordis4.0.0-alpha.0.linkmind",
+      "url": "/blogs/cordis06/4bf2d78945050621.linkmind",
+      "size": 86963
+    }
+  ]
+}
